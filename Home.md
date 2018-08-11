@@ -1,8 +1,12 @@
 # Stats607-Fall2018 
 
-[Syllabus] (https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Syllabus_2018.pdf)
+***
 
-Class Materials:
+## [Class Syllabus](https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Syllabus_2018.pdf)
+
+***
+
+## Class Materials:
 
 ### Week 1 (Sept 5)
 
