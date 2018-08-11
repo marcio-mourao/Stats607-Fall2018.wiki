@@ -1,4 +1,6 @@
-# Welcome to the Stats607-Fall2018 Schedule:
+# Stats607-Fall2018 Syllabus: 
+
+# Stats607-Fall2018 Schedule:
 
 ### Week 1 (Sept 5)
 
