@@ -1,0 +1,47 @@
+# Welcome to the Stats607-Fall2018 Schedule:
+
+### Week 1 (Sept 5)
+
+Lecture 1: Introduction to Stats 607 and Python
+	
+### Week 2 (Sept 10 & 12)
+
+Lecture 2: Control Flow and Function Arguments
+
+Lecture 3: Data Structures
+
+### Week 3 (Sept 17 & 19)
+
+Lecture 4: Standard Library		 
+
+Lecture 5: Input and Output
+
+### Week 4 (Sept 24 & 26)
+
+Lecture 6: Numpy
+
+Lecture 7: Numpy
+
+### Week 5 (Oct 1 & 3)
+
+Lecture 8: Python Internals, Memory Management, Serialization
+
+Lecture 9: Python Classes, Object Oriented Paradigm
+
+### Week 6 (Oct 8 & 10)
+
+Lecture 10: Pandas Dataframes
+
+Lecture 11: Pandas Dataframes 
+
+### Week 7 (Oct 15 & 17)
+
+Lecture 12: Profiling and Optimizing Python Code
+
+Lecture 13: Strategies for Documenting and Debugging Code
+
+### Week 8 (Oct 22 & 24)
+
+Lecture 14: To be determined
+
+Lecture 15: To be determined
