@@ -10,7 +10,7 @@
 
 ### Week 1 (Sept 5)
 
-[Lecture 1: Introduction to Stats 607 and Python](https://nbviewer.jupyter.org/github/marcio-mourao/Stats607-Fall2018/blob/master/Lecture1.ipynb)
+[Lecture 1: Introduction to Stats 607 and Python](https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture1.ipynb)
 	
 ### Week 2 (Sept 10 & 12)
 
