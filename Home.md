@@ -14,7 +14,7 @@
 	
 ### Week 2 (Sept 10 & 12)
 
-Lecture 2: Control Flow and Function Arguments
+[Lecture 2: Control Flow and Function Arguments](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture2.html)
 
 Lecture 3: Data Structures
 
