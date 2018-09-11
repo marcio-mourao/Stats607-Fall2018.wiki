@@ -11,10 +11,20 @@
 ### Week 1 (Sept 5)
 
 [Lecture 1: Introduction to Stats 607 and Python](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture1.html)
+
+Readings:
+
+* [Introduction section from the Python tutorial](https://docs.python.org/3.6/tutorial/introduction.html)
+
+* [Official style guide for Python code](https://www.python.org/dev/peps/pep-0008/)
 	
 ### Week 2 (Sept 10 & 12)
 
 [Lecture 2: Control Flow and Function Arguments](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture2.html)
+
+Readings:
+
+* [Control flow section from the Python tutorial](https://docs.python.org/3.6/tutorial/controlflow.html)
 
 Lecture 3: Data Structures
 
