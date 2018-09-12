@@ -26,7 +26,11 @@ Readings:
 
 * [Control flow section from the Python tutorial](https://docs.python.org/3.6/tutorial/controlflow.html)
 
-Lecture 3: Data Structures
+[Lecture 3: Data Structures](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture3.html)
+
+Readings:
+
+* [Data Structures section from the Python tutorial](https://docs.python.org/3.6/tutorial/datastructures.html)
 
 ### Week 3 (Sept 17 & 19)
 
