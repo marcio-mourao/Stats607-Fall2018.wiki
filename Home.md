@@ -62,8 +62,6 @@ Lecture 12: Profiling and Optimizing Python Code
 
 Lecture 13: Strategies for Documenting and Debugging Code
 
-### Week 8 (Oct 22 & 24)
+### Week 8 (Oct 22)
 
 Lecture 14: To be determined
-
-Lecture 15: To be determined
