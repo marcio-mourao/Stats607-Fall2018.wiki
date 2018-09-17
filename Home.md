@@ -34,21 +34,25 @@ Readings:
 
 ### Week 3 (Sept 17 & 19)
 
-Lecture 4: Standard Library		 
+[Lecture 4: Standard Library](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture4.html)
 
-Lecture 5: Input and Output
+Readings:
+
+* [Standard Library section from the Python tutorial](https://docs.python.org/3.6/tutorial/stdlib.html)
+		 
+Lecture 5: Reading and Writing Files, Errors and Exceptions
 
 ### Week 4 (Sept 24 & 26)
 
-Lecture 6: Numpy
+Lecture 6: Python Internals, Memory Management, Serialization
 
-Lecture 7: Numpy
+Lecture 7: Python Classes, Object Oriented Paradigm
 
 ### Week 5 (Oct 1 & 3)
 
-Lecture 8: Python Internals, Memory Management, Serialization
+Lecture 8: Numpy
 
-Lecture 9: Python Classes, Object Oriented Paradigm
+Lecture 9: Numpy
 
 ### Week 6 (Oct 8 & 10)
 
