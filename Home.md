@@ -38,6 +38,8 @@ Readings:
 
 Readings:
 
+* [Modules from the Python tutorial](https://docs.python.org/3.6/tutorial/modules.html)
+
 * [Standard Library section from the Python tutorial](https://docs.python.org/3.6/tutorial/stdlib.html)
 		 
 Lecture 5: Reading and Writing Files, Errors and Exceptions
