@@ -41,6 +41,8 @@ Readings:
 * [Modules from the Python tutorial](https://docs.python.org/3.6/tutorial/modules.html)
 
 * [Standard Library section from the Python tutorial](https://docs.python.org/3.6/tutorial/stdlib.html)
+
+* [Tutorialspoint](https://www.tutorialspoint.com/python3/python_reg_expressions.htm)
 		 
 Lecture 5: Reading and Writing Files, Errors and Exceptions
 
