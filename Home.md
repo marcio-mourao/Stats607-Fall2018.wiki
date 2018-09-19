@@ -44,7 +44,13 @@ Readings:
 
 * [Tutorialspoint](https://www.tutorialspoint.com/python3/python_reg_expressions.htm)
 		 
-Lecture 5: Reading and Writing Files, Errors and Exceptions
+[Lecture 5: Reading and Writing Files, Errors and Exceptions](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture5.html)
+
+Readings:
+
+* [Reading and writing files from the Python tutorial](https://docs.python.org/3.6/tutorial/inputoutput.html#reading-and-writing-files)
+
+* [Errors and exceptions from the Python tutorial](https://docs.python.org/3.6/tutorial/errors.html)
 
 ### Week 4 (Sept 24 & 26)
 
