@@ -54,9 +54,9 @@ Readings:
 
 ### Week 4 (Sept 24 & 26)
 
-Lecture 6: Python Internals, Memory Management, Serialization
+[Lecture 6: Python Internals, Memory Management](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture6.html)
 
-Lecture 7: Python Classes, Object Oriented Paradigm
+[Lecture 7: Python Classes, Object Oriented Paradigm](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture7.html)
 
 ### Week 5 (Oct 1 & 3)
 
