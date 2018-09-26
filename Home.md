@@ -56,9 +56,15 @@ Readings:
 
 [Lecture 6: Python Internals, Memory Management](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture6.html)
 
+Readings:
+
+* [Garbage Collector Module](https://docs.python.org/3.6/library/gc.html)
+
 [Lecture 7: Serialization, Python Classes, Numpy](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture7.html)
 
 Readings:
+
+* [Classes from the Python tutorial](https://docs.python.org/3.6/tutorial/classes.html)
 
 * [What is Numpy?](https://docs.scipy.org/doc/numpy-1.14.0/user/whatisnumpy.html)
 
