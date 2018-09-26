@@ -56,25 +56,29 @@ Readings:
 
 [Lecture 6: Python Internals, Memory Management](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture6.html)
 
-[Lecture 7: Python Classes, Object Oriented Paradigm](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture7.html)
+[Lecture 7: Serialization, Python Classes, Numpy](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture7.html)
+
+Readings:
+
+* [What is Numpy?](https://docs.scipy.org/doc/numpy-1.14.0/user/whatisnumpy.html)
+
+* [Numpy Reference](https://docs.scipy.org/doc/numpy/reference/)
 
 ### Week 5 (Oct 1 & 3)
 
 Lecture 8: Numpy
 
-Lecture 9: Numpy
+Lecture 9: Pandas Dataframes
 
 ### Week 6 (Oct 8 & 10)
 
 Lecture 10: Pandas Dataframes
 
-Lecture 11: Pandas Dataframes 
+Lecture 11: Profiling and Optimizing Python Code
 
-### Week 7 (Oct 15 & 17)
+### Week 7 (Oct 17)
 
-Lecture 12: Profiling and Optimizing Python Code
-
-Lecture 13: Strategies for Documenting and Debugging Code
+Lecture 12: Strategies for Documenting and Debugging Code
 
 ### Week 8 (Oct 22)
 
