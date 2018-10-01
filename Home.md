@@ -72,7 +72,11 @@ Readings:
 
 ### Week 5 (Oct 1 & 3)
 
-Lecture 8: Numpy
+[Lecture 8: [Numpy](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture8.html)
+
+Readings:
+
+* [Numpy Reference](https://docs.scipy.org/doc/numpy/reference/)
 
 Lecture 9: Pandas Dataframes
 
