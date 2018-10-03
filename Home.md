@@ -78,11 +78,17 @@ Readings:
 
 * [Numpy Reference](https://docs.scipy.org/doc/numpy/reference/)
 
-Lecture 9: Pandas Dataframes
+[Lecture 9: Pandas](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture9.html)
+
+Readings:
+
+* [Pandas Documentation](http://pandas.pydata.org/pandas-docs/stable/)
+
+* [Pandas Reference](https://pandas.pydata.org/)
 
 ### Week 6 (Oct 8 & 10)
 
-Lecture 10: Pandas Dataframes
+Lecture 10: Pandas
 
 Lecture 11: Profiling and Optimizing Python Code
 
