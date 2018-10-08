@@ -104,4 +104,4 @@ Lecture 12: Scipy and Matplotlib
 
 ### Week 8 (Oct 22)
 
-Lecture 14: Debugging and Profiling
+Lecture 13: Debugging and Profiling
