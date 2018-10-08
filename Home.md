@@ -88,14 +88,20 @@ Readings:
 
 ### Week 6 (Oct 8 & 10)
 
-Lecture 10: Pandas
+[Lecture 10: Pandas](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture10.html)
 
-Lecture 11: Profiling and Optimizing Python Code
+Readings:
+
+* [Pandas Documentation](http://pandas.pydata.org/pandas-docs/stable/)
+
+* [Pandas Reference](https://pandas.pydata.org/)
+
+Lecture 11: Regression and Classification using Pandas
 
 ### Week 7 (Oct 17)
 
-Lecture 12: Strategies for Documenting and Debugging Code
+Lecture 12: Scipy and Matplotlib
 
 ### Week 8 (Oct 22)
 
-Lecture 14: To be determined
+Lecture 14: Debugging and Profiling
