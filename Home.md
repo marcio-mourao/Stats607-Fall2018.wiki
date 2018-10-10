@@ -96,7 +96,13 @@ Readings:
 
 * [Pandas Reference](https://pandas.pydata.org/)
 
-Lecture 11: Regression and Classification using Pandas
+[Lecture 11: Regression and Classification using Pandas](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture11.html)
+
+Readings:
+
+* [StatsModels](https://www.statsmodels.org/stable/index.html)
+
+* [Scikit-Learn](http://scikit-learn.org/stable/#)
 
 ### Week 7 (Oct 17)
 
