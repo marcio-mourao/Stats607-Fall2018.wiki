@@ -106,7 +106,12 @@ Readings:
 
 ### Week 7 (Oct 17)
 
-Lecture 12: Scipy and Matplotlib
+[Lecture 12: Scipy and Matplotlib](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture12.html)
+
+Readings:
+
+* [Scipy](https://docs.scipy.org/doc/scipy/reference/tutorial/general.html)
+* [Matplotlib](https://matplotlib.org)
 
 ### Week 8 (Oct 22)
 
