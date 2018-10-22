@@ -115,4 +115,9 @@ Readings:
 
 ### Week 8 (Oct 22)
 
-Lecture 13: Debugging and Profiling
+[Lecture 13: Debugging and Profiling](http://htmlpreview.github.io/?https://github.com/marcio-mourao/Stats607-Fall2018/blob/master/Lecture13.html)
+
+Readings:
+
+* [Debugging and Profiling](https://docs.python.org/3.6/library/debug.html?highlight=profiling)
+* [Timeit](https://docs.python.org/3.6/library/timeit.html#module-timeit)
